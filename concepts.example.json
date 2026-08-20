@@ -1,0 +1,12 @@
+[
+  {"name": "Pygame", "terms": ["pygame"]},
+  {"name": "Game loop", "terms": ["game loop"]},
+  {"name": "Frame rate", "terms": ["frame rate", "fps", "clock.tick"]},
+  {"name": "Surface", "terms": ["surface"]},
+  {"name": "Sprites", "terms": ["sprite"]},
+  {"name": "Events", "terms": ["event"]},
+  {"name": "Collision detection", "terms": ["collid", "collision"]},
+  {"name": "Vectors", "terms": ["vector"]},
+  {"name": "Velocity and acceleration", "terms": ["velocity", "accelerat"]},
+  {"name": "Gravity", "terms": ["gravity"]}
+]
